@@ -21,7 +21,7 @@ export const Hero = () => {
       {/* Background Image & Gradient Overlay */}
       <div className="absolute inset-0 pointer-events-none">
         <img
-          src="/hero.png"
+          src={`${import.meta.env.BASE_URL}hero.png`}
           alt=""
           className="w-full h-full object-cover opacity-20"
         />
@@ -106,7 +106,7 @@ export const Hero = () => {
               <div className="relative glass-strong rounded-3xl p-4 shadow-2xl">
                 <div className="relative overflow-hidden rounded-2xl aspect-[4/5] bg-secondary">
                   <img
-                    src="/profile-pcs.jpeg"
+                    src={`${import.meta.env.BASE_URL}profile-pcs.jpeg`}
                     alt="Portrait of Lalise Adem Wado, Software Engineering student"
                     className="w-full h-full object-cover object-top"
                   />

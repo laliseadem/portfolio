@@ -9,7 +9,7 @@ const projects = [
     category: 'Web & React',
     description:
       'A responsive dark-mode portfolio built with React 19, Vite 8, and Tailwind CSS v4—featuring glassmorphism UI, IntersectionObserver scroll-reveal animations, category-filtered projects, and an interactive testimonial carousel.',
-    image: '/hero.png',
+    image: `${import.meta.env.BASE_URL}hero.png`,
     tags: ['React 19', 'Vite 8', 'Tailwind CSS v4', 'Lucide React'],
     githubUrl: 'https://github.com/laliseadem/Portfolio',
   },
@@ -18,7 +18,7 @@ const projects = [
     category: 'Enterprise & DB',
     description:
       'A 4-layer commercial desktop ERP built with .NET 10, DevExpress WinForms 26.2, EF Core 10, and PostgreSQL 18—featuring order workflows, polymorphic pricing strategies, 7 interactive reports, DPAPI security, and an AI Assistant with live PostgreSQL fallback.',
-    image: '/projects/project1.jpeg',
+    image: `${import.meta.env.BASE_URL}projects/project1.jpeg`,
     tags: ['.NET 10', 'C#', 'PostgreSQL 18', 'EF Core 10', 'DevExpress'],
     githubUrl: 'https://github.com/laliseadem/CleanPro-DryCleaningManagement',
   },
@@ -27,7 +27,7 @@ const projects = [
     category: 'AI & ML',
     description:
       'A Windows Forms machine learning app using ML.NET and MobileNetV2 transfer learning to train models directly in code, classify images with per-class confidence bars, run batch folder predictions, and export results to CSV.',
-    image: '/projects/project2.jpeg',
+    image: `${import.meta.env.BASE_URL}projects/project2.jpeg`,
     tags: ['C#', '.NET 10', 'ML.NET', 'TensorFlow'],
     githubUrl: 'https://github.com/laliseadem/YMH219-ImageClassifier',
   },
@@ -36,7 +36,7 @@ const projects = [
     category: 'AI & ML',
     description:
       'A computer vision desktop application built with OpenCvSharp4 featuring Haar Cascade face detection, histogram equalization, multi-sample face capture, and custom LBPH model training with confidence scoring.',
-    image: '/projects/project3.jpeg',
+    image: `${import.meta.env.BASE_URL}projects/project3.jpeg`,
     tags: ['C#', '.NET 10', 'OpenCvSharp4', 'Computer Vision'],
     githubUrl: 'https://github.com/laliseadem/YMH219-FaceRecognition',
   },
@@ -45,7 +45,7 @@ const projects = [
     category: 'Desktop & API',
     description:
       'An asynchronous Windows Forms translator supporting 14 languages via the MyMemory REST API, complete with alternative dictionary meanings, persistent JSON history, .txt export, and System.Speech text-to-speech playback.',
-    image: '/projects/project4.jpeg',
+    image: `${import.meta.env.BASE_URL}projects/project4.jpeg`,
     tags: ['C#', '.NET 10', 'HttpClient', 'REST API', 'System.Speech'],
     githubUrl: 'https://github.com/laliseadem/YMH219-Translator',
   },
