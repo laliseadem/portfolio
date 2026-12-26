@@ -1,16 +1,62 @@
-# React + Vite
+# Lalise Adem Wado — Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive, dark-themed personal portfolio website built with **React**, **Vite**, **Tailwind CSS v4**, and **Lucide React**.
 
-Currently, two official plugins are available:
+> **Aspiring Software Developer | Building Meaningful Solutions**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- **Responsive Navigation** — Fixed glassmorphism navbar with scroll detection and animated mobile menu.
+- **Hero Section** — Introduction, custom studio portrait, floating card animation, and social links.
+- **About & Experience** — Software engineering background at Firat University, core technologies, and timeline milestones.
+- **Projects Showcase** — Interactive category filtering (`All`, `Enterprise & DB`, `AI & ML`, `Desktop & API`) featuring real GitHub repositories.
+- **Testimonials & Contact** — Interactive testimonial carousel and a controlled React contact form.
+- **Scroll-Reveal Animations** — Custom `IntersectionObserver`-based `Reveal` component and CSS keyframe animations with `prefers-reduced-motion` support.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- **Frontend:** React 19, JavaScript (ES6+)
+- **Build Tool:** Vite 8
+- **Styling:** Tailwind CSS v4 (`@tailwindcss/vite`)
+- **Icons:** Lucide React & custom SVG brand icons
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Project Structure
+
+```text
+dev-pesonal-portifolio/
+├── public/
+│   ├── projects/          # Project preview images
+│   ├── hero.png           # Hero background image
+│   └── profile-photo.jpg  # Portfolio portrait
+├── src/
+│   ├── components/        # Reusable UI (Button, BrandIcons, Reveal)
+│   ├── layouts/           # Navbar and Footer
+│   ├── sections/          # Hero, About, Projects, Experience, Testimonials, Contact
+│   ├── App.jsx
+│   ├── index.css          # Tailwind v4 theme tokens & animations
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## Getting Started
+
+```bash
+# Install dependencies
+npm install
+
+# Start development server (http://localhost:5173)
+npm run dev
+
+# Run linter
+npm run lint
+
+# Build for production
+npm run build
+```
+
+## Contact
+
+- **GitHub:** [github.com/laliseadem](https://github.com/laliseadem)
+- **Email:** [laliseadem8@gmail.com](mailto:laliseadem8@gmail.com)

@@ -5,6 +5,15 @@ import { Reveal } from '@/components/Reveal';
 
 const projects = [
   {
+    title: 'Personal Developer Portfolio',
+    category: 'Web & React',
+    description:
+      'A responsive dark-mode portfolio built with React 19, Vite 8, and Tailwind CSS v4—featuring glassmorphism UI, IntersectionObserver scroll-reveal animations, category-filtered projects, and an interactive testimonial carousel.',
+    image: '/hero.png',
+    tags: ['React 19', 'Vite 8', 'Tailwind CSS v4', 'Lucide React'],
+    githubUrl: 'https://github.com/laliseadem/Portfolio',
+  },
+  {
     title: 'CleanPro — Dry Cleaning Management System',
     category: 'Enterprise & DB',
     description:
@@ -42,7 +51,7 @@ const projects = [
   },
 ];
 
-const categories = ['All', 'Enterprise & DB', 'AI & ML', 'Desktop & API'];
+const categories = ['All', 'Web & React', 'Enterprise & DB', 'AI & ML', 'Desktop & API'];
 
 export const Projects = () => {
   const [activeCategory, setActiveCategory] = useState('All');
